@@ -8,7 +8,7 @@
 ***
 ### Users Table
 |    column            |    type       |    max length    |    default    |      constraints    |
-|----------------------|---------------|------------------|---------------|:-------------------:|
+|----------------------|:-------------:|:----------------:|:-------------:|:-------------------:|
 |    firstName         |    varchar    |        50        |       no      |    not null         |
 |    lastName          |    varchar    |        50        |       no      |    not null         |
 |    email             |    varchar    |        50        |       no      |    not null, unique |
@@ -17,7 +17,7 @@
 
 ### Campsites Table
 |    column           |    type       |    max length    |    default    |                constraints              |
-|---------------------|---------------|------------------|---------------|:---------------------------------------:|
+|---------------------|:-------------:|:----------------:|:-------------:|:---------------------------------------:|
 |    campName         |    varchar    |        50        |       no      |                not null                 |
 |    campSummary      |    varchar    |        50        |       no      |                not null                 |
 |    campDescription  |    text       |                  |       no      |                not null                 |
@@ -48,7 +48,7 @@
 
 ### Reservations Table
 | column       | type       | max length | default | constraints                           |
-|--------------|------------|------------|---------|:-------------------------------------:|
+|--------------|:----------:|:----------:|:-------:|:-------------------------------------:|
 | user_id      | integer    |            | no      | not null, references:(Users.id)       |
 | campsite_id  | integer    |            | no      | not null, references:(Campsites.id)   |
 | start_date   | timestampz |            | no      | not null                              |
@@ -57,7 +57,7 @@
 
 ### Reviews Table
 |    column               |    type           |    max length    |    default    |     constraints                     |
-|-------------------------|-------------------|------------------|---------------|:-----------------------------------:|
+|-------------------------|:-----------------:|:----------------:|:-------------:|:-----------------------------------:|
 |    user_id              |    integer        |                  |       no      | not null, references:(Users.id)     |
 |    campsite_id          |    integer        |                  |       no      | not null, references:(Campsites.id) |
 |    title                |    varchar        |       255        |       no      |      not null                       |
