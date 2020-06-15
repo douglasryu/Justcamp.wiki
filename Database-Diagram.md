@@ -1,1 +1,1 @@
-placeholder
+[[images/database_schema.png]]
