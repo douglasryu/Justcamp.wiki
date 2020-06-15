@@ -1,6 +1,4 @@
-# JUSTCAMP MVP List.
-Justcamp is a Hipcamp clone designed to provide campsite information, booking, and the ability to leave a reviews. The Justcamp camps list is searchable by camp name, and each camp details page shows the available amenities and activities along with an interactive Google Map.
-
+## JUSTCAMP MVP List.
 
 **1. User Authentication** (06/08/20)
    - Users can create accounts, login, and logout.
