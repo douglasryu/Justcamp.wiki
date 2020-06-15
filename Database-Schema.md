@@ -46,31 +46,19 @@
 |    swimming         |    boolean    |                  |       no      |                not null                 |
 |    wildlife         |    boolean    |                  |       no      |                not null                 |
 
-### Transactions Table
-| column    | type    | max length | default | constraints                           |
-|-----------|---------|------------|---------|---------------------------------------|
-| companyId | integer |            | no      | not null, references:(companies.id) |
-| shares    | integer |            | no      | not null                              |
-| price     | numeric |            | no      | not null                              |
-| buySell   | boolean |            | no      | not null                              |
+### Reservations Table
+| column       | type       | max length | default | constraints                           |
+|--------------|------------|------------|---------|:-------------------------------------:|
+| user_id      | integer    |            | no      | not null, references:(Users.id)       |
+| campsite_id  | integer    |            | no      | not null, references:(Campsites.id)   |
+| start_date   | timestampz |            | no      | not null                              |
+| end_date     | timestampz |            | no      | not null                              |
+| totalCost    | integer    |            | no      | not null                              |
 
-### Companies Table
-|    column               |    type           |    max length    |    default    |     constraints    |
-|-------------------------|-------------------|------------------|---------------|:------------------:|
-|    name                 |    varchar        | 50               |       no      |      not null      |
-|    symbol               |    varchar        | 5                |       no      |      not null      |
-|    description          |    text           |                  |       no      |      not null      |
-|    ceo                  |    varchar        | 50               |       no      |      not null      |
-|    employees            |    integer        |                  |       no      |      not null      |
-|    headquarters         |    varchar(50)    | 50               |       no      |      not null      |
-|    founded              |    numeric        |                  |       no      |      not null      |
-|    marketCap            |    numeric        |                  |       no      |      not null      |
-|    priceEarningRatio    |    numeric        |                  |       no      |      not null      |
-|    dividendVield        |    numeric        |                  |       no      |      not null      |
-|    averageVolume        |    numeric        |                  |       no      |      not null      |
-
-### Watchlist Table
-|      column     |      type     | max length | default | constraints                         |
-|:---------------:|:-------------:|------------|---------|-------------------------------------|
-|    userId       |    integer    |            | no      | not null, references:(users.id)     |
-|    companyId    |    integer    |            | no      | not null, references:(companies.id) |
+### Reviews Table
+|    column               |    type           |    max length    |    default    |     constraints                     |
+|-------------------------|-------------------|------------------|---------------|:-----------------------------------:|
+|    user_id              |    integer        |                  |       no      | not null, references:(Users.id)     |
+|    campsite_id          |    integer        |                  |       no      | not null, references:(Campsites.id) |
+|    title                |    varchar        |       255        |       no      |      not null                       |
+|    body                 |    varchar        |       255        |       no      |      not null                       |
