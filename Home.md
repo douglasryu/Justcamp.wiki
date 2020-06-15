@@ -10,5 +10,5 @@ Rockinhood is built using these technologies:
 * Postgres
 * JWT & Bcryptjs
 * React
+* Redux
 * Google Maps API
-
