@@ -6,7 +6,6 @@
 ***
 ### Camps
 * GET /camps - returns all campsites information
-* GET /camps/:campId - returns campsite information
 
 ***
 ### Reservations
