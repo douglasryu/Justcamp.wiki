@@ -3,7 +3,7 @@
 **1. User Authentication** (06/08/20)
    - Users can create accounts, login, and logout.
    - User demo account and functionality.
-   - Booking and Leaving reviews are restricted to only loggin in users.
+   - Booking and Leaving reviews are restricted to only logged in users.
 
 **2. Campsite Details Page** (06/09/20)
    - Users can navigate to a campsite details page to view description, amenities, and available activities.
